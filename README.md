@@ -1,3 +1,5 @@
+> **Archived fork snapshot.** This repository is retained for historical reference and is not the active Classinus Thonny plugin source. See the canonical repository: [https://github.com/granink/thonny-classinus](https://github.com/granink/thonny-classinus).
+
 # thonny-classinus
 
 Thonny plugin that adds a Classinus panel to the right of the editor.
